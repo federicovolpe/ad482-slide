@@ -1,5 +1,4 @@
-# AD482 — mappe e schemi animati
+# AD482 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **AD482**.
-
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Materiale visuale (solo HTML) del corso **AD482** (Red Hat AMQ Streams / Apache Kafka): 20 schemi animati e la mappa interattiva.
+Pagina: https://federicovolpe.github.io/ad482-slide/
